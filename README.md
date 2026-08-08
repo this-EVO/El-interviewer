@@ -23,13 +23,4 @@
 ---
 
 ###  App Preview
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <video src="https://github.com/user-attachments/assets/4a40ca67-5fdc-427d-a29a-d550df9007e8"
- controls></video>
-      </td>
-    </tr>
-  </table>
-</di
+https://github.com/user-attachments/assets/4a40ca67-5fdc-427d-a29a-d550df9007e8
