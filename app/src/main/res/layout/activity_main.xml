@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111413"
+    tools:context=".MainActivity">
+
+    <!--character elements-->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/easyInterviewerImg"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="64dp"
+        android:contentDescription="easy interviewr image"
+        android:src="@drawable/easy_interviewer"
+        app:layout_constraintEnd_toStartOf="@id/mediumInterviewerImg"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:elevation="100dp"
+        tools:outlineSpotShadowColor="#29FF00" />
+
+    <TextView
+        android:id="@+id/easyInterviewerTxt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Easy"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/easyInterviewerImg"
+        app:layout_constraintStart_toStartOf="@id/easyInterviewerImg"
+        app:layout_constraintTop_toBottomOf="@id/easyInterviewerImg"
+        tools:textColor="#60F99E" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/mediumInterviewerImg"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="16dp"
+        android:contentDescription="medium interviewr image"
+        android:src="@drawable/medium_interviewer"
+        app:layout_constraintEnd_toStartOf="@id/hardInterviewerImg"
+        app:layout_constraintStart_toEndOf="@id/easyInterviewerImg"
+        app:layout_constraintTop_toTopOf="@id/easyInterviewerImg"
+        tools:elevation="100dp"
+        tools:outlineSpotShadowColor="#FF9800" />
+
+    <TextView
+        android:id="@+id/mediumInterviewerTxt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Medium"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/mediumInterviewerImg"
+        app:layout_constraintStart_toStartOf="@id/mediumInterviewerImg"
+        app:layout_constraintTop_toBottomOf="@id/mediumInterviewerImg"
+        tools:textColor="#FF9800" />
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/hardInterviewerImg"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="16dp"
+        android:contentDescription="hard interviewr image"
+        android:outlineSpotShadowColor="#F00000"
+        android:src="@drawable/hard_interviewer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/mediumInterviewerImg"
+        app:layout_constraintTop_toTopOf="@id/mediumInterviewerImg"
+        tools:elevation="100dp" />
+
+
+    <TextView
+        android:id="@+id/hardInterviewerTxt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Hard"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/hardInterviewerImg"
+        app:layout_constraintStart_toStartOf="@id/hardInterviewerImg"
+        app:layout_constraintTop_toBottomOf="@id/hardInterviewerImg"
+        tools:textColor="#FF5959" />
+
+    <!--question card element-->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/questionCard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="48dp"
+        android:layout_marginBottom="48dp"
+        android:backgroundTint="#0C0F0E"
+        android:outlineSpotShadowColor="#323534"
+        app:cardCornerRadius="24dp"
+        app:layout_constraintBottom_toTopOf="@id/challengeBtn"
+        app:layout_constraintEnd_toEndOf="@id/hardInterviewerImg"
+        app:layout_constraintStart_toStartOf="@id/easyInterviewerImg"
+        app:layout_constraintTop_toBottomOf="@id/easyInterviewerTxt">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/questionImg"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="16dp"
+                tools:src="@drawable/img" />
+
+            <TextView
+                android:id="@+id/questionTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="monospace"
+                android:lineHeight="32dp"
+                android:textAlignment="center"
+                android:textColor="#B9FFD5"
+                android:textSize="18sp"
+                tools:text="What is the purpose of the onCreate() method
+ shown in the code above?" />
+
+        </LinearLayout>
+
+
+    </androidx.cardview.widget.CardView>
+
+
+    <!--questions Button-->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/challengeBtn"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="48dp"
+        android:layout_marginBottom="32dp"
+        android:backgroundTint="#60F99E"
+        android:fontFamily="sans-serif-medium"
+        android:text="Challenge"
+        android:textColor="#111413"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
